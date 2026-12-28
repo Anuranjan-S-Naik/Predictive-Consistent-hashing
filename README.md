@@ -83,4 +83,4 @@ All services read `config.yaml`. Key parameters:
 
 ## License
 
-Research project — not for production deployment.
+Licensed under the [MIT License](LICENSE).
